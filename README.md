@@ -18,6 +18,8 @@ docker run --rm --gpus all homelessdreamer/krig-miner:latest \
   --user YOUR_WALLET/WORKER
 ```
 
+On Vast.ai, the image automatically replaces `WORKER` with that instance's ID (`CONTAINER_ID`). The wallet portion stays unchanged. If the ID is not available, the supplied worker name is used as-is.
+
 ## Automatic Updates
 
 GitHub Actions periodically checks for new Krig Miner releases. When a new version is available, it automatically builds and publishes the Docker image to Docker Hub.
@@ -25,4 +27,3 @@ GitHub Actions periodically checks for new Krig Miner releases. When a new versi
 ## Upstream
 
 https://github.com/kryptex/krig-miner
-
