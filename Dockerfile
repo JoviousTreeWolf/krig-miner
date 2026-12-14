@@ -23,4 +23,7 @@ RUN set -eux; \
     rm miner.tar.gz; \
     chmod +x krig-miner
 
-ENTRYPOINT ["/opt/krig-miner/krig-miner"]
+COPY docker-entrypoint.sh /opt/krig-miner/docker-entrypoint.sh
+RUN chmod +x /opt/krig-miner/docker-entrypoint.sh
+
+ENTRYPOINT ["/opt/krig-miner/docker-entrypoint.sh"]
